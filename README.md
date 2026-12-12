@@ -12,7 +12,7 @@
   <a href="https://producer.opus.pro/plugin"><strong>Get started</strong></a> &nbsp; | &nbsp;
   <a href="https://producer.opus.pro/download?ref=plugin_readme">Desktop app</a> &nbsp; | &nbsp;
   <a href="https://producer.opus.pro/docs">Documentation</a>
-</p>
+</p> 
 
 ## Prefer an app?
 
